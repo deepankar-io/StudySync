@@ -1,0 +1,7 @@
+[
+  { "date": "2027-01-26", "name": "Republic Day", "type": "NATIONAL" },
+  { "date": "2027-03-22", "name": "Holi", "type": "FESTIVAL" },
+  { "date": "2027-08-15", "name": "Independence Day", "type": "NATIONAL" },
+  { "date": "2027-10-02", "name": "Gandhi Jayanti", "type": "NATIONAL" },
+  { "date": "2027-10-29", "name": "Diwali", "type": "FESTIVAL" }
+]
