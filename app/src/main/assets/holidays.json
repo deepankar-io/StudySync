@@ -1,7 +1,24 @@
 [
+  { "date": "2026-12-25", "name": "Christmas", "type": "HOLIDAY" },
+  { "date": "2027-01-01", "name": "New Year's Day", "type": "HOLIDAY" },
+  { "date": "2027-01-14", "name": "Makar Sankranti / Pongal", "type": "FESTIVAL" },
   { "date": "2027-01-26", "name": "Republic Day", "type": "NATIONAL" },
+  { "date": "2027-02-11", "name": "Basant Panchami / Saraswati Puja", "type": "FESTIVAL" },
+  { "date": "2027-03-06", "name": "Maha Shivaratri", "type": "FESTIVAL" },
+  { "date": "2027-03-10", "name": "Eid-ul-Fitr", "type": "FESTIVAL" },
   { "date": "2027-03-22", "name": "Holi", "type": "FESTIVAL" },
+  { "date": "2027-03-26", "name": "Good Friday", "type": "HOLIDAY" },
+  { "date": "2027-04-14", "name": "Ambedkar Jayanti / Baisakhi", "type": "HOLIDAY" },
+  { "date": "2027-04-15", "name": "Ram Navami", "type": "FESTIVAL" },
+  { "date": "2027-05-17", "name": "Eid-ul-Adha", "type": "FESTIVAL" },
+  { "date": "2027-05-20", "name": "Buddha Purnima", "type": "HOLIDAY" },
   { "date": "2027-08-15", "name": "Independence Day", "type": "NATIONAL" },
+  { "date": "2027-08-17", "name": "Raksha Bandhan", "type": "FESTIVAL" },
+  { "date": "2027-08-25", "name": "Janmashtami", "type": "FESTIVAL" },
   { "date": "2027-10-02", "name": "Gandhi Jayanti", "type": "NATIONAL" },
-  { "date": "2027-10-29", "name": "Diwali", "type": "FESTIVAL" }
+  { "date": "2027-10-10", "name": "Dussehra (Vijayadashami)", "type": "FESTIVAL" },
+  { "date": "2027-10-29", "name": "Diwali", "type": "FESTIVAL" },
+  { "date": "2027-11-04", "name": "Chhath Puja", "type": "FESTIVAL" },
+  { "date": "2027-11-14", "name": "Guru Nanak Jayanti", "type": "FESTIVAL" },
+  { "date": "2027-12-25", "name": "Christmas", "type": "HOLIDAY" }
 ]
